@@ -1,4 +1,5 @@
 using Unity.Netcode;
+using UnityEditor.SearchService;
 using UnityEngine;
 
 public class RpcTest : NetworkBehaviour
@@ -18,7 +19,12 @@ public class RpcTest : NetworkBehaviour
         if (IsOwner) //Only send an RPC to the owner of the NetworkObject
         {
             ServerOnlyRpc(value + 1, sourceNetworkObjectId);
+
+            //transform.position = Vector3.zero;
+            Vector3 currentPosition = transform.position;
+            transform.position = currentPosition;
         }
+
     }
 
     [Rpc(SendTo.Server)]

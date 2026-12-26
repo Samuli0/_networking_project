@@ -39,6 +39,75 @@ public class Player_Controller :  NetworkBehaviour
 
     public NetworkVariable<Vector3> Position = new NetworkVariable<Vector3>();
     private bool spawn = false;
+    /*/// ---------------------------------------------------------GPT stuff
+    //[SerializeField] private PlayerCamera playerCamera;
+
+    public override void OnNetworkSpawn()
+    {
+        PlayerCamera cam = GetComponentInChildren<PlayerCamera>(true);
+
+        if (cam == null)
+        {
+            Debug.LogError("No camera found on player " + OwnerClientId);
+            return;
+        }
+
+        if (IsOwner)
+        {
+            cam.enabled = true;
+            cam.gameObject.tag = "MainCamera";
+
+            Debug.Log("Camera activated for player: " + OwnerClientId);
+        }
+        else
+        {
+            cam.enabled = false;
+            cam.gameObject.tag = "Untagged";
+
+            Debug.Log("Camera disabled for player: " + OwnerClientId);
+        }
+    }
+    //*///
+    //*///
+    public override void OnNetworkSpawn()
+    {
+        PlayerCamera followScript =
+            GetComponentInChildren<PlayerCamera>(true);
+
+        UnityEngine.Camera unityCamera =
+            GetComponentInChildren<UnityEngine.Camera>(true);
+
+        if (unityCamera == null)
+        {
+            Debug.LogError("Unity Camera not found!");
+            return;
+        }
+
+        bool isLocalPlayer = IsOwner;
+
+        unityCamera.enabled = isLocalPlayer;
+
+        if (followScript != null)
+        {
+            followScript.enabled = isLocalPlayer;
+
+            if (isLocalPlayer)
+            {
+                followScript.SetTarget(this);
+            }
+        }
+
+        unityCamera.gameObject.tag =
+            isLocalPlayer ? "MainCamera" : "Untagged";
+
+        Debug.Log(
+            $"Player {OwnerClientId}: " +
+            $"IsOwner={IsOwner}, " +
+            $"UnityCamera={unityCamera.enabled}"
+        );
+    }
+
+    //*/// ----------------------------------------------------------GPT stuff ends
 
     public void HandleInput()
     {
@@ -53,7 +122,7 @@ public class Player_Controller :  NetworkBehaviour
             _commandW.Execute();
             _last = _commandW;
             _coms.Push(_commandW);
-            //Debug.Log("W-Pressed");
+            Debug.Log("W-Pressed");
             _recom.Clear();
         }
         if (Keyboard.current.aKey.isPressed) // a
@@ -112,7 +181,7 @@ public class Player_Controller :  NetworkBehaviour
             }
         }
 
-        SubmitPositionRequestRpc();
+        //SubmitPositionRequestRpc();
     }
     [Rpc(SendTo.Server)]
     private void SubmitPositionRequestRpc(RpcParams rpcParams = default)
@@ -162,7 +231,14 @@ public class Player_Controller :  NetworkBehaviour
     // Update is called once per frame
     void Update()
     {
+        /*///
         if (this) HandleInput(); //handle input && move player // may or may not work
+        //*///
 
+        //*///
+        //if (!IsOwner) { return; }
+
+        HandleInput();
+        //*///
     }
 }

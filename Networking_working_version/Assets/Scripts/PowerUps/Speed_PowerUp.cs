@@ -26,6 +26,7 @@ public class Speed_PowerUp : MonoBehaviour
             if (player != null)
             {
                 player.MoveDistance = 0.06f;
+                //player.BuffExpiration();
                 Destroy(this.gameObject);
             }
         }

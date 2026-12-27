@@ -127,7 +127,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 100}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 73
+  controlID: 97
   draggingID: 0
 --- !u!114 &6
 MonoBehaviour:
@@ -301,8 +301,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Multiplayer Play Mode\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1428
-    y: 24
+    x: 1427
+    y: 79
     width: 492
     height: 907
   m_SerializedDataModeController:
@@ -338,7 +338,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 24
+    y: 79
     width: 300
     height: 446
   m_SerializedDataModeController:
@@ -374,7 +374,7 @@ MonoBehaviour:
         m_OriginalEventType: 11
         m_IsRenamingFilename: 0
         m_TrimLeadingAndTrailingWhitespace: 0
-        m_ClientGUIView: {fileID: 0}
+        m_ClientGUIView: {fileID: 3}
       m_SearchString: 
     m_ExpandedScenes: []
     m_CurrenRootInstanceID: 0
@@ -404,7 +404,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 496
+    y: 551
     width: 1426
     height: 435
   m_SerializedDataModeController:
@@ -448,7 +448,7 @@ MonoBehaviour:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs: e0ba0000
     m_LastClickedID: 47840
-    m_ExpandedIDs: 00000000deba0000e0ba0000
+    m_ExpandedIDs: 00000000deba0000e0ba0000b4bc0000bcbc0000f0bc0000e8c5000034c6000000ca9a3bffffff7f
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -605,8 +605,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Scene\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 302
-    y: 24
+    x: 301
+    y: 79
     width: 1124
     height: 446
   m_SerializedDataModeController:
@@ -1111,9 +1111,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: -3.0417442, y: -4.612256, z: -8.339757}
+    m_Target: {x: 4.7573676, y: -12.353964, z: 54.891376}
     speed: 2
-    m_Value: {x: -3.0417442, y: -4.612256, z: -8.339757}
+    m_Value: {x: 4.7573676, y: -12.353964, z: 54.891376}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1159,13 +1159,13 @@ MonoBehaviour:
     m_GridAxis: 1
     m_gridOpacity: 0.5
   m_Rotation:
-    m_Target: {x: -0.23689355, y: 0.50534827, z: -0.14657995, w: -0.81671584}
+    m_Target: {x: -0.19214734, y: -0.06707117, z: 0.013162906, w: -0.97897655}
     speed: 2
-    m_Value: {x: -0.23689356, y: 0.50534827, z: -0.14657995, w: -0.8167159}
+    m_Value: {x: -0.19214855, y: -0.06707159, z: 0.013162988, w: -0.9789827}
   m_Size:
-    m_Target: 14.024509
+    m_Target: 18.81652
     speed: 2
-    m_Value: 14.024509
+    m_Value: 18.81652
   m_Ortho:
     m_Target: 0
     speed: 2

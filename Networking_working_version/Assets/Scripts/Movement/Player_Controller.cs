@@ -109,6 +109,17 @@ public class Player_Controller :  NetworkBehaviour
     }
 
     //*/// ----------------------------------------------------------GPT stuff ends
+    float timer = 0f;
+    public void BuffExpiration()
+    {
+        
+        timer += Time.deltaTime;
+        if (timer >= 10f)
+        {
+            MoveDistance = 0.02f;
+            timer = 0f;
+        }
+    }
 
     public void HandleInput()
     {
@@ -249,7 +260,10 @@ public class Player_Controller :  NetworkBehaviour
             prev_MoveDistance = MoveDistance;
         }
 
-
+        if (MoveDistance >= 0.03)
+        {
+            BuffExpiration();
+        }
         HandleInput();
         //*///
     }

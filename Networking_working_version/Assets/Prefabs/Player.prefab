@@ -22,7 +22,7 @@ GameObject:
   - component: {fileID: -6092988798390207314}
   m_Layer: 0
   m_Name: Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -447,5 +447,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6810433eac92f06458d31c46930727a9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Camera
-  cameraID: 0
-  controller: {fileID: 6916590798234678768}
+  offset: {x: 0, y: 5, z: -9}

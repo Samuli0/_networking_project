@@ -11,8 +11,9 @@ using UnityEngine.UIElements;
 
 public class Player_Controller :  NetworkBehaviour
 {
-    [Range(0.01f, 0.1f)]
-    public float MoveDistance = 1.0f;
+    [Range(0.01f, 0.3f)]
+    public float MoveDistance = 0.1f;
+    private float prev_MoveDistance;
 
     [Range(1.0f, 10.0f)]
     public float JumpForce = 5.0f;
@@ -122,7 +123,7 @@ public class Player_Controller :  NetworkBehaviour
             _commandW.Execute();
             _last = _commandW;
             _coms.Push(_commandW);
-            Debug.Log("W-Pressed");
+            //Debug.Log("W-Pressed");
             _recom.Clear();
         }
         if (Keyboard.current.aKey.isPressed) // a
@@ -215,7 +216,7 @@ public class Player_Controller :  NetworkBehaviour
         //*/// -------------- assing camera for player with ID // ID from separate script
         playerID = 0;
         //*///
-
+        prev_MoveDistance = MoveDistance;
 
 
         _rb = GetComponent<Rigidbody>();
@@ -237,6 +238,17 @@ public class Player_Controller :  NetworkBehaviour
 
         //*///
         //if (!IsOwner) { return; }
+
+        if (MoveDistance != prev_MoveDistance) // update movement speed
+        {
+            _commandW = new MoveForwardCommand(transform, MoveDistance); // W
+            _commandA = new MoveLeftCommand(transform, MoveDistance); // A
+            _commandS = new MoveBackCommand(transform, MoveDistance); // S
+            _commandD = new MoveRightCommand(transform, MoveDistance); // D
+
+            prev_MoveDistance = MoveDistance;
+        }
+
 
         HandleInput();
         //*///

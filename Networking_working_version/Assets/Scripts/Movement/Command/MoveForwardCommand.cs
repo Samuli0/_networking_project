@@ -9,6 +9,7 @@ public class MoveForwardCommand : ICommand
     {
         _transform = transform;
         _amount = amount;
+
     }
 
     public void Execute()

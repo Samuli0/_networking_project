@@ -1,6 +1,7 @@
 using UnityEngine;
+using Unity.Netcode;
 
-public class Speed_PowerUp : MonoBehaviour
+public class Speed_PowerUp : NetworkBehaviour
 {
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -15,19 +16,24 @@ public class Speed_PowerUp : MonoBehaviour
     }
     private void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag("Player"))
+
+        if (IsServer)
         {
-            
-            Player_Controller player = other.GetComponent<Player_Controller>();
-            
-
-            Debug.Log("Powerup was hit");
-
-            if (player != null)
+            if (other.CompareTag("Player"))
             {
-                player.MoveDistance = 0.06f;
-                //player.BuffExpiration();
-                Destroy(this.gameObject);
+                Player_Controller player = other.GetComponent<Player_Controller>();
+
+
+                Debug.Log("Powerup was hit");
+
+                if (player != null)
+                {
+                    //player.MoveDistance = 0.06f;
+                    player.SetSpeedRpc(0.06f);
+                    //player.BuffExpiration();
+                    //Destroy(this.gameObject);
+                    NetworkObject.Despawn();
+                }
             }
         }
     }

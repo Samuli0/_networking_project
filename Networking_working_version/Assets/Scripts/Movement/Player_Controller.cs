@@ -12,7 +12,9 @@ using UnityEngine.UIElements;
 public class Player_Controller :  NetworkBehaviour
 {
     [Range(0.01f, 0.3f)]
-    public float MoveDistance = 0.1f;
+
+
+    public float MoveDistance;
     private float prev_MoveDistance;
 
     [Range(1.0f, 10.0f)]
@@ -40,6 +42,13 @@ public class Player_Controller :  NetworkBehaviour
 
     public NetworkVariable<Vector3> Position = new NetworkVariable<Vector3>();
     private bool spawn = false;
+
+    [Rpc(SendTo.Owner)]
+    public void SetSpeedRpc(float newSpeed)
+    {
+        MoveDistance = newSpeed;
+    }
+
     /*/// ---------------------------------------------------------GPT stuff
     //[SerializeField] private PlayerCamera playerCamera;
 

@@ -270,11 +270,11 @@ MonoBehaviour:
   RotationInterpolationType: 0
   ScaleInterpolationType: 0
   PositionLerpSmoothing: 1
-  PositionMaxInterpolationTime: 0.1
+  PositionMaxInterpolationTime: 0.367
   RotationLerpSmoothing: 1
-  RotationMaxInterpolationTime: 0.1
-  ScaleLerpSmoothing: 1
-  ScaleMaxInterpolationTime: 0.1
+  RotationMaxInterpolationTime: 0.4
+  ScaleLerpSmoothing: 0
+  ScaleMaxInterpolationTime: 0.181
   AuthorityMode: 1
   TickSyncChildren: 0
   UseUnreliableDeltas: 0

@@ -37,7 +37,7 @@ namespace HelloWorld
             }
             else 
             { 
-                Position.Value = transform.position + new Vector3(0f, 0f, 1f);
+                //Position.Value = transform.position + new Vector3(0f, 0f, 1f);
             }
             //Debug.Log("kek");
         }

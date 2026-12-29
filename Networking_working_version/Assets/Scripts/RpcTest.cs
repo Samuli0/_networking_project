@@ -20,7 +20,7 @@ public class RpcTest : NetworkBehaviour
         {
             ServerOnlyRpc(value + 1, sourceNetworkObjectId);
 
-            //transform.position = Vector3.zero;
+            //transform.position = Vector3.zero; // doesnt move with this
             Vector3 currentPosition = transform.position;
             transform.position = currentPosition;
         }

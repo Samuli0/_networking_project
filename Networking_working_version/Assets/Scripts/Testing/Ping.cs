@@ -29,8 +29,8 @@ public class Ping : MonoBehaviour
 //*///
 
 //*/// ----------------------- full vibe code since having issues
-using Unity.Netcode;
-using UnityEngine;
+//using Unity.Netcode;
+//using UnityEngine;
 
 public class Ping : NetworkBehaviour
 {

@@ -275,5 +275,12 @@ public class Player_Controller :  NetworkBehaviour
         }
         HandleInput();
         //*///
+
+        //*/// ----- the disconnect key
+        if (Input.GetKeyDown(KeyCode.K))
+        {
+            NetworkManager.Singleton.Shutdown();
+        }
+        //*///
     }
 }

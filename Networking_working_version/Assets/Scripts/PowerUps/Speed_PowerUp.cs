@@ -28,11 +28,9 @@ public class Speed_PowerUp : NetworkBehaviour
 
                 if (player != null)
                 {
-                    //player.MoveDistance = 0.06f;
                     player.SetSpeedRpc(0.06f);
-                    //player.BuffExpiration();
-                    //Destroy(this.gameObject);
-                    NetworkObject.Despawn();
+                    NetworkObject.Despawn(); 
+                    //bug -- still there visually for other players if they join later
                 }
             }
         }

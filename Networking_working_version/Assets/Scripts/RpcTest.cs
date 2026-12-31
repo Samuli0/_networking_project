@@ -21,8 +21,8 @@ public class RpcTest : NetworkBehaviour
             ServerOnlyRpc(value + 1, sourceNetworkObjectId);
 
             //transform.position = Vector3.zero; // doesnt move with this
-            Vector3 currentPosition = transform.position;
-            transform.position = currentPosition;
+            //Vector3 currentPosition = transform.position;
+            //transform.position = currentPosition; // after a later inspection these do nothing ffs
         }
 
     }

@@ -447,6 +447,7 @@ GameObject:
   - component: {fileID: 8625224998230791721}
   - component: {fileID: 6384895260500537259}
   - component: {fileID: 7210728436110235827}
+  - component: {fileID: 3097193144319289466}
   m_Layer: 5
   m_Name: PlayerUI
   m_TagString: Untagged
@@ -550,6 +551,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   latencyText: {fileID: 7564768458584055138}
+--- !u!114 &3097193144319289466
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4784237863621698313}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76f104d29e09a8e43b04f605d7bb65c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ShowTopMostFoldoutHeaderGroup: 1
 --- !u!1 &9084881639359314443
 GameObject:
   m_ObjectHideFlags: 0

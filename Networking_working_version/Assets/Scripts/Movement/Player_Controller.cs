@@ -134,8 +134,8 @@ public class Player_Controller :  NetworkBehaviour
     {
 
         //_last = null;// no error every update with this here.
-        if (!IsOwner)
-            return;
+        //if (!IsOwner)
+            //return; // another thing that did nothing :DD great...
 
         if (Keyboard.current.wKey.isPressed) // W
         {
@@ -234,7 +234,7 @@ public class Player_Controller :  NetworkBehaviour
     void Start()
     {
         //*/// -------------- assing camera for player with ID // ID from separate script
-        playerID = 0;
+        //playerID = 0;
         //*///
         prev_MoveDistance = MoveDistance;
 

@@ -55,7 +55,7 @@ public class Ping : NetworkBehaviour
         pingStartTime = Time.realtimeSinceStartup;
         waitingForResponse = true;
 
-        Debug.Log("Sending ping...");
+        //Debug.Log("Sending ping...");
 
         PingServerRpc();
     }
@@ -65,7 +65,7 @@ public class Ping : NetworkBehaviour
     {
         ulong senderId = rpcParams.Receive.SenderClientId;
 
-        Debug.Log($"Server received ping from client {senderId}");
+        //Debug.Log($"Server received ping from client {senderId}");
 
         PingResponseRpc(
             RpcTarget.Single(senderId, RpcTargetUse.Temp)
@@ -80,7 +80,7 @@ public class Ping : NetworkBehaviour
 
         waitingForResponse = false;
 
-        Debug.Log($"Ping: {Pingret:F1} ms");
+        //Debug.Log($"Ping: {Pingret:F1} ms");
     }
 
     public override void OnNetworkDespawn()

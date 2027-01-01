@@ -202,7 +202,7 @@ public class Player_Controller :  NetworkBehaviour
             }
         }
 
-        //SubmitPositionRequestRpc();
+        //SubmitPositionRequestRpc(); 
     }
     [Rpc(SendTo.Server)]
     private void SubmitPositionRequestRpc(RpcParams rpcParams = default)
